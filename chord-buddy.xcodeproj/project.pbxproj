@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		9477CEAB2E3C6D70000832F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9477CE912E3C6D6E000832F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9477CE982E3C6D6E000832F0;
+			remoteInfo = "chord-buddy";
+		};
+		9477CEB52E3C6D70000832F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9477CE912E3C6D6E000832F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9477CE982E3C6D6E000832F0;
+			remoteInfo = "chord-buddy";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9477CE992E3C6D6E000832F0 /* chord-buddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "chord-buddy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9477CEAA2E3C6D70000832F0 /* chord-buddyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "chord-buddyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9477CEB42E3C6D70000832F0 /* chord-buddyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "chord-buddyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9477CE9B2E3C6D6E000832F0 /* chord-buddy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "chord-buddy";
+			sourceTree = "<group>";
+		};
+		9477CEAD2E3C6D70000832F0 /* chord-buddyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "chord-buddyTests";
+			sourceTree = "<group>";
+		};
+		9477CEB72E3C6D70000832F0 /* chord-buddyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "chord-buddyUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9477CE962E3C6D6E000832F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9477CEA72E3C6D70000832F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9477CEB12E3C6D70000832F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9477CE902E3C6D6E000832F0 = {
+			isa = PBXGroup;
+			children = (
+				9477CE9B2E3C6D6E000832F0 /* chord-buddy */,
+				9477CEAD2E3C6D70000832F0 /* chord-buddyTests */,
+				9477CEB72E3C6D70000832F0 /* chord-buddyUITests */,
+				9477CE9A2E3C6D6E000832F0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9477CE9A2E3C6D6E000832F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9477CE992E3C6D6E000832F0 /* chord-buddy.app */,
+				9477CEAA2E3C6D70000832F0 /* chord-buddyTests.xctest */,
+				9477CEB42E3C6D70000832F0 /* chord-buddyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9477CE982E3C6D6E000832F0 /* chord-buddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9477CEBE2E3C6D70000832F0 /* Build configuration list for PBXNativeTarget "chord-buddy" */;
+			buildPhases = (
+				9477CE952E3C6D6E000832F0 /* Sources */,
+				9477CE962E3C6D6E000832F0 /* Frameworks */,
+				9477CE972E3C6D6E000832F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9477CE9B2E3C6D6E000832F0 /* chord-buddy */,
+			);
+			name = "chord-buddy";
+			packageProductDependencies = (
+			);
+			productName = "chord-buddy";
+			productReference = 9477CE992E3C6D6E000832F0 /* chord-buddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9477CEA92E3C6D70000832F0 /* chord-buddyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9477CEC12E3C6D70000832F0 /* Build configuration list for PBXNativeTarget "chord-buddyTests" */;
+			buildPhases = (
+				9477CEA62E3C6D70000832F0 /* Sources */,
+				9477CEA72E3C6D70000832F0 /* Frameworks */,
+				9477CEA82E3C6D70000832F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9477CEAC2E3C6D70000832F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9477CEAD2E3C6D70000832F0 /* chord-buddyTests */,
+			);
+			name = "chord-buddyTests";
+			packageProductDependencies = (
+			);
+			productName = "chord-buddyTests";
+			productReference = 9477CEAA2E3C6D70000832F0 /* chord-buddyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9477CEB32E3C6D70000832F0 /* chord-buddyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9477CEC42E3C6D70000832F0 /* Build configuration list for PBXNativeTarget "chord-buddyUITests" */;
+			buildPhases = (
+				9477CEB02E3C6D70000832F0 /* Sources */,
+				9477CEB12E3C6D70000832F0 /* Frameworks */,
+				9477CEB22E3C6D70000832F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9477CEB62E3C6D70000832F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9477CEB72E3C6D70000832F0 /* chord-buddyUITests */,
+			);
+			name = "chord-buddyUITests";
+			packageProductDependencies = (
+			);
+			productName = "chord-buddyUITests";
+			productReference = 9477CEB42E3C6D70000832F0 /* chord-buddyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9477CE912E3C6D6E000832F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					9477CE982E3C6D6E000832F0 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					9477CEA92E3C6D70000832F0 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 9477CE982E3C6D6E000832F0;
+					};
+					9477CEB32E3C6D70000832F0 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 9477CE982E3C6D6E000832F0;
+					};
+				};
+			};
+			buildConfigurationList = 9477CE942E3C6D6E000832F0 /* Build configuration list for PBXProject "chord-buddy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9477CE902E3C6D6E000832F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9477CE9A2E3C6D6E000832F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9477CE982E3C6D6E000832F0 /* chord-buddy */,
+				9477CEA92E3C6D70000832F0 /* chord-buddyTests */,
+				9477CEB32E3C6D70000832F0 /* chord-buddyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9477CE972E3C6D6E000832F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9477CEA82E3C6D70000832F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9477CEB22E3C6D70000832F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9477CE952E3C6D6E000832F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9477CEA62E3C6D70000832F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9477CEB02E3C6D70000832F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9477CEAC2E3C6D70000832F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9477CE982E3C6D6E000832F0 /* chord-buddy */;
+			targetProxy = 9477CEAB2E3C6D70000832F0 /* PBXContainerItemProxy */;
+		};
+		9477CEB62E3C6D70000832F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9477CE982E3C6D6E000832F0 /* chord-buddy */;
+			targetProxy = 9477CEB52E3C6D70000832F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9477CEBC2E3C6D70000832F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9477CEBD2E3C6D70000832F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		9477CEBF2E3C6D70000832F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "chord-buddy/chord_buddy.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"chord-buddy/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pakholeung37.chord-buddy";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9477CEC02E3C6D70000832F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "chord-buddy/chord_buddy.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"chord-buddy/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pakholeung37.chord-buddy";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9477CEC22E3C6D70000832F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pakholeung37.chord-buddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/chord-buddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/chord-buddy";
+			};
+			name = Debug;
+		};
+		9477CEC32E3C6D70000832F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pakholeung37.chord-buddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/chord-buddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/chord-buddy";
+			};
+			name = Release;
+		};
+		9477CEC52E3C6D70000832F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pakholeung37.chord-buddyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "chord-buddy";
+			};
+			name = Debug;
+		};
+		9477CEC62E3C6D70000832F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.pakholeung37.chord-buddyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "chord-buddy";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9477CE942E3C6D6E000832F0 /* Build configuration list for PBXProject "chord-buddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9477CEBC2E3C6D70000832F0 /* Debug */,
+				9477CEBD2E3C6D70000832F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9477CEBE2E3C6D70000832F0 /* Build configuration list for PBXNativeTarget "chord-buddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9477CEBF2E3C6D70000832F0 /* Debug */,
+				9477CEC02E3C6D70000832F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9477CEC12E3C6D70000832F0 /* Build configuration list for PBXNativeTarget "chord-buddyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9477CEC22E3C6D70000832F0 /* Debug */,
+				9477CEC32E3C6D70000832F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9477CEC42E3C6D70000832F0 /* Build configuration list for PBXNativeTarget "chord-buddyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9477CEC52E3C6D70000832F0 /* Debug */,
+				9477CEC62E3C6D70000832F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9477CE912E3C6D6E000832F0 /* Project object */;
+}
