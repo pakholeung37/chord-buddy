@@ -219,7 +219,7 @@ struct ContentView: View {
         Text(midiState.chordName)
             .font(.system(size: 50, weight: .bold, design: .rounded))
             .foregroundColor(.white)
-            .padding(20)
+            .frame(width: 300, height: 80, alignment: .center)
             .background(Color.black.opacity(midiState.backgroundOpacity))
             .cornerRadius(15)
             .shadow(radius: 10)
